@@ -5,7 +5,7 @@ Library UI ringan untuk Roblox (Luau).
 ## Load
 
 ```lua
-local Virgoboy = loadstring(game:HttpGet("https://raw.githubusercontent.com/USERNAME/REPO/main/Virgoboy.lua"))()
+local Virgoboy = loadstring(game:HttpGet("https://raw.githubusercontent.com/Vircap02/Virgoboy-UI/refs/heads/main/Virgoboy.lua"))()
 ```
 
 ## Contoh
