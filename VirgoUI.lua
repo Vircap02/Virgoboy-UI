@@ -1,5 +1,5 @@
 --// VirgoUI Library
---// Usage: local VirgoUI = loadstring(game:HttpGet("RAW_URL"))()
+--// Usage: local VirgoUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/Vircap02/Virgoboy-UI/refs/heads/main/VirgoUI.lua"))()
 
 local cloneref = cloneref or function(x) return x end
 local coreGui = cloneref(game:GetService("CoreGui"))
